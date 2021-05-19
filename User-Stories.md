@@ -38,14 +38,15 @@
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
 
-## Games
+## GameJams
 
-### Adding a Review/Rating
+### Hosting a GameJam
 
-* As a logged in and authorized user, I want to add a review or rating to a game.
-  *  When I'm on the game page:
-     * I would like a clear area with a ratings bar, a text box, and a submit button for me to be able to add a rating/review
+* As a logged in and authorized user, I want to be able to host a game jam.
+  *  When I'm on the game jam creation page:
+     * I would like to be able to fill out the title, themes, description, startDate, duration
      * I would like to see the review in the review on the page as soon as I submit the review
+
 
 ### Editing a Review/Rating
 
