@@ -43,43 +43,71 @@
 ### Hosting a GameJam
 
 * As a logged in and authorized user, I want to be able to host a game jam.
-  *  When I'm on the game jam creation page:
-     * I would like to be able to fill out the title, themes, description, startDate, duration
-     * I would like to see the review in the review on the page as soon as I submit the review
+  *  When I'm on the GameJam creation page:
+     * I would like to be able to fill out the title, themes, description, startDate, duration, and location.
+     * I would like to be able to see the GameJam's page as soon as I submit.
+
+### Editing a GameJam event
+
+* As a logged in and authorized GameJam host, I want to edit the GameJam information and moderate teams and team generated content.
+     * I would like an edit button on various sections of the GameJam's page allowing me to edit the information in that section.
+       * In case teams or other users post content that is inappropriate or breaks the rules, I would like to be able to delete said content.
+       * In case teams or other users break the rules or otherwise need to be disassociated with the GameJam, I would like to be able to remove teams or users from the GameJam's team roster.
+
+### Deleting a GameJam event
+
+* As a logged in and authorized host, I want be able to delete a GameJam event in case it needs to be cancelled or it has ended.
 
 
-### Editing a Review/Rating
+## Teams
 
-* As a logged in and authorized user, I want to edit a review or rating to a game by clicking the edit button.
-  *  When I'm on the game page:
-     * I would like an edit button on my review/rating so I can easily, click and edit the rating/review.
-       * In case I change my mind later
+### Team Creation
+
+* As a logged in and authorized team captain, I want to be able to create a team and submit to GameJams.
+  *  When I'm on the team creation page:
+     * I would like to be able to name my team.
+     * I would like to be able to find potential team members.
+     * I would like to be able to add team members
+     * I would like to be able to add additional information about my team such as a short blurb about the team or its mission.
+
+### Team Management
+
+* As a logged in and authorized team captain, I want to be able to manage my team and enter/submit to GameJams
+  *  When I'm on the team dashboard:
+     * I would like to be able to edit my team name and information
+     * I would like to be able to find potential team members.
+     * I would like to be able to add team members.
+     * I would like to be able to give other team members captain privileges.
+     * I would like to be able to kick team members from the team.
+     * I would like to be able to assign team members tasks and due dates.
+     * I would like the team's games and information to be displayed on the team's public page.
+     * I would like to be able to disband the team and delete the team's page.
+  *  When I'm on a GameJam's page:
+     * I would like to be able to enter as a GameJam team.
+     * I would like to be able to submit our game to to the GameJam.
+     * I would like to be able to withdraw from a GameJam
 
 
-### Deleting a Review/Rating
+## Individual Users
 
-* As a logged in and authorized user, I want be able to delete a rating or review of a game by clicking the delete button.
-  *  When I'm on the games:
-     * I would like a delete button on my review/rating so I can quickly delete the rating/review.
+### Profile Management
 
-
-## My Games
-
-### Viewing My Games
-
-* As a logged in and authorized user, I want to be able to see all the games in my games list.
-  *  When I'm on my games list page:
-     * I would like a list of all games I have added to my games list
-     * I would like to filter games between the play status, ratings, and console type
-     * I would like to be able to change the play status of the game through a selection list
-     * I would like to be able to create a custom library to add games into
-
-### Adding to My Games
-
-* As a logged in and authorized user, I want to add a game to my games so I can keep track of what games I've played, am playing, or want to play.
-  *  When I'm on the game page:
-     * I would a selection list on the page to be able to quickly add the game to my games list under the specified play status
-     * I would like to be able to change the status through the same selection list if I had made an initial mistake
+* As a logged in and authorized user, I would like to edit and manage my profile.
+  * On the home page:
+    * I would like to be able to browse and search games.
+    * I would like to be able to browse and search teams.
+    * I would like to be able to browse and search GameJams.
+  * On my profile page:
+    * I would like to be able to edit my personal information.
+    * I would like to be able to edit my stated skillset.
+    * I would like a list of the teams I'm on.
+    * I would like a list of GameJams I'm entered in.
+    * I would like a list of the games I've worked to be displayed on my public page.
+  * On the team's page:
+    * I would like to be able to request to be on the team.
+    * Once on the team, I would like to be able to leave the team if necessary.
+  * On the GameJam's page:
+    * I would like to be able to browse and search for teams looking for members.
 
 
 
