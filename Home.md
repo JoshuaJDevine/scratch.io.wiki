@@ -1,10 +1,10 @@
-# Welcome to the aa-python-group-project wiki!
+# Welcome to the AA-Python-Group-Project wiki!
 
-Project 3 is a website for finding game jams to participate in and for finding teams for those game jams.
+AA-Python-Group-Project is a website for finding game jams to participate in and for finding teams for those game jams.
 
-## [Feature List]
+## [MVP Feature List]
 
-List of features needed for the minimum viable product, MVP
+List of features needed for the minimum viable product (MVP)
 
 ## [User Stories and Acceptance Criteria]
 
@@ -23,7 +23,7 @@ accessing the database from the backend
 
 Routes that return an HTML page that the user can interact with
 
-[Feature List]: ./MVP-Feature-List
+[MVP Feature List]: ./MVP-Feature-List
 
 [User Stories and Acceptance Criteria]: ./user-stories
 
