@@ -44,3 +44,11 @@ Project 3 is a website for finding game jams to participate in and for finding t
 * Logged in users have a profile page that they can edit.
   * Profile pages contains sections for skillset, bio, game jams, teams, and games.
 * All users can view a user profiles.
+
+## Bonus - Project Organization Features
+
+## Bonus - Live Chat for Team Communication
+
+## Bonus - Team Search - Google Maps API Utilization
+
+## Bonus - Team Match Making / Game-ification of participating in Game Jams
