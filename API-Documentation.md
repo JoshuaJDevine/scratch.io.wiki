@@ -19,7 +19,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Team
 * `GET /teams` - Return all teams.
 * `GET /teams/:id` - Return team data for a single team.
-* `POST /teams` - Create a new team.
+* `PATCH /teams` - Create a new team.
 * `PATCH /teams/:id/` - Update a team.
 * `DELETE /teams/:id/` - Delete a team.
 
