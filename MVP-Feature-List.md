@@ -41,7 +41,7 @@ Project 3 is a website for finding game jams to participate in and for finding t
 ## 5. User
 
 * Logged in users have a profile page that they can edit.
-* Profile pages contains sections for skillset, bio, game jams, teams, and games.
+* Profile pages contains sections for username, bio, website, github, profilePic, skills, game jams, teams, and games.
 * All users can view a users profile.
 
 ## Bonus - Project Organization Features
