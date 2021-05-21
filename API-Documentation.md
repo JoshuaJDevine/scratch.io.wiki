@@ -6,6 +6,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * `GET /users` - Return all users.
 * `GET /users/:id` - Return user data for a single user.
 * `POST /users` - Create a new user.
+* `POST /users/login` - Log in the user.
+* `POST /users/logout` - Logs out the user.
 * `PATCH /users/` - Update a user.
 * `DELETE /users/:id/` - Delete a user.
 
