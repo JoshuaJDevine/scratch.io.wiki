@@ -1,5 +1,5 @@
 https://dbdiagram.io/d/608054ecb29a09603d118656
-
+```
 Table users {
   userId int [pk, increment] // auto-increment
   username string [not null]
@@ -94,3 +94,4 @@ ref: skills.skillId < users_skills.skillId
 
 ref: teams.teamId < skills_teams.teamId
 ref: skills.skillId < skills_teams.skillId
+```
