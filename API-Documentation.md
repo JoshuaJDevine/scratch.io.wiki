@@ -2,40 +2,33 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## Filter
+## User
+* `GET /users` - Return all users.
+* `GET /users/:id` - Return user data for a single user.
+* `POST /users` - Create a new user.
+* `PATCH /users/` - Update a user.
+* `DELETE /users/:id/` - Delete a user.
 
-* A logged in user may filter through games through specified filter options.
+## Game
+* `GET /games` - Return all games.
+* `GET /games/:id` - Return game data for a single game.
+* `POST /games` - Create a new game.
+* `PATCH /games/:id/` - Update a game.
+* `DELETE /games/:id/` - Delete a game.
 
-  * `POST/games/api`
+## Team
+* `GET /teams` - Return all teams.
+* `GET /teams/:id` - Return team data for a single team.
+* `POST /teams` - Create a new team.
+* `PATCH /teams/:id/` - Update a team.
+* `DELETE /teams/:id/` - Delete a team.
 
-## Rating
+## GameJam
+* `GET /gamejams` - Return all game jams.
+* `GET /gamejams/:id` - Return game jam data for a single game jam.
+* `POST /gamejams` - Create a new game jam.
+* `PATCH /gamejams/:id/` - Update a game jam.
+* `DELETE /gamejams/:id/` - Delete a game jam.
 
-* A logged in user may add, edit, or delete a rating they have made to a game and see it update without having to refresh the page.
-
-  * `POST /games/:id/`
-  * `PUT /games/:id/`
-  * `DELETE /games/:id/`
-
-## Review
-
-* A logged in user may add, edit, or delete a review they have made to a game and see it update without having to refresh the page.
-  
-  * `POST /games/:id/`
-  * `PUT /games/:id/`
-  * `DELETE /games/:id/`
-
-## Adding a Custom Game Collection
-
-* A logged in user may add a custom game collection in addition to the default collections.
-
-  * `POST /mygames/libraries/add`
-  * `DELETE /mygames/libraries/:libraryId/delete`
-
-## Adding to Custom Game Collection
-
-* A logged in user may add a game to their existing game collection, which by default includes All, Played, and Currently Playing, but with an option to create a custom game collection.
-
-  * `POST /mygames/libraries/:libraryId/:gameId/add`
-  * `PUT /mygames/:gameId/played`
-  * `DELETE /mygames/libraries/:libraryId/:gameId/delete`
-  * `DELETE /mygames/:gameId/delete`
+## Skill
+* `GET /skills` - Return all skills
